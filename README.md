@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/dotfiles.png">
-
 **my terminal-first setup, versioned and reproducible**
 
 ![Shell](https://img.shields.io/badge/shell-bash%20%7C%20zsh-0d1117?style=for-the-badge&logo=gnubash&logoColor=3fb950)
